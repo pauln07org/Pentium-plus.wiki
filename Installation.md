@@ -24,6 +24,6 @@ If you already have a MultiMC instance with Fabric Loader, skip to step 4.
 2. Open MultiMC and click `Add Instance`, make sure the correct version is selected, give your instance a name and click `OK`.
 3. Click `Edit Instance` with your new instance selected and then click `Install Fabric` then `OK`.
 4. Download Pentium plus from [here](https://github.com/pauln07org/Pentium-plus/releases).
-5. Go back to MultiMC and click the `Loader Mods` tab in the edit instance window, drag the downloaded meteor jar into the middle of the mods screen.
+5. Go back to MultiMC and click the `Loader Mods` tab in the edit instance window, drag the downloaded Pentium plus jar into the middle of the mods screen.
 6. Thats it, just click `Launch` to start up Pentium plus.
 
